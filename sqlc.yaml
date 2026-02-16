@@ -1,0 +1,9 @@
+version: "2"
+sql:
+  - schema: "db/schema.sql"
+    queries: "db/queries.sql"
+    engine: "mysql"
+    gen:
+      go:
+        package: "db"
+        out: "db"
