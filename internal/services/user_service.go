@@ -1,14 +1,14 @@
 package services
 
 import (
-	db2 "cloudagenda-go-backend/internal/db"
-	"cloudagenda-go-backend/internal/repositories"
 	"context"
 	"crypto/rand"
 	"crypto/sha1"
 	"database/sql"
 	"encoding/base64"
 	"errors"
+	db2 "go-apirest-boilerplate/internal/db"
+	"go-apirest-boilerplate/internal/repositories"
 	"time"
 
 	"golang.org/x/crypto/pbkdf2"

@@ -1,9 +1,9 @@
 package middleware
 
 import (
-	"cloudagenda-go-backend/internal/config"
-	"cloudagenda-go-backend/internal/db"
 	"context"
+	"go-apirest-boilerplate/internal/config"
+	"go-apirest-boilerplate/internal/db"
 	"net/http"
 	"strings"
 

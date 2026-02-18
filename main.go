@@ -1,13 +1,13 @@
 package main
 
 import (
-	"cloudagenda-go-backend/internal/config"
-	"cloudagenda-go-backend/internal/db"
-	handlers2 "cloudagenda-go-backend/internal/handlers"
-	"cloudagenda-go-backend/internal/middleware"
-	"cloudagenda-go-backend/internal/repositories"
-	"cloudagenda-go-backend/internal/services"
 	"fmt"
+	"go-apirest-boilerplate/internal/config"
+	"go-apirest-boilerplate/internal/db"
+	handlers2 "go-apirest-boilerplate/internal/handlers"
+	"go-apirest-boilerplate/internal/middleware"
+	"go-apirest-boilerplate/internal/repositories"
+	"go-apirest-boilerplate/internal/services"
 	"net/http"
 	"os"
 )

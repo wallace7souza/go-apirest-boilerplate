@@ -1,4 +1,4 @@
-module cloudagenda-go-backend
+module go-apirest-boilerplate
 
 go 1.26
 

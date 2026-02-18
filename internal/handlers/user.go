@@ -1,9 +1,9 @@
 package handlers
 
 import (
-	"cloudagenda-go-backend/internal/db"
-	"cloudagenda-go-backend/internal/services"
 	"encoding/json"
+	"go-apirest-boilerplate/internal/db"
+	"go-apirest-boilerplate/internal/services"
 	"net/http"
 )
 

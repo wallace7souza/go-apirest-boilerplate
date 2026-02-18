@@ -1,9 +1,9 @@
 package repositories
 
 import (
-	db2 "cloudagenda-go-backend/internal/db"
 	"context"
 	"database/sql"
+	db2 "go-apirest-boilerplate/internal/db"
 )
 
 type UserRepository interface {
